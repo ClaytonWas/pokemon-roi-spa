@@ -1,7 +1,7 @@
 {
   "contractVersion": 1,
-  "generatedAt": "2026-12-02T21:36:28.597Z",
-  "tcgcsvLastUpdated": "2026-12-02T20:05:44+0000",
+  "generatedAt": "2026-12-03T21:34:37.457Z",
+  "tcgcsvLastUpdated": "2026-12-03T20:06:15+0000",
   "status": "ok",
   "summary": {
     "setsProcessed": 42,
@@ -13,12 +13,12 @@
     "cardsUsingPriceFallback": 0,
     "excludedNonPackCards": 1,
     "fx": {
-      "usdCad": 1.4235,
-      "date": "2026-12-02",
+      "usdCad": 1.4266,
+      "date": "2026-12-03",
       "source": "Bank of Canada Valet FXUSDCAD"
     },
     "requests": 102,
-    "durationMs": 16829
+    "durationMs": 16704
   },
   "setsMissingPullData": [
     {
