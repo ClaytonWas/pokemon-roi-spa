@@ -1,7 +1,7 @@
 {
   "contractVersion": 1,
-  "generatedAt": "2026-12-03T21:34:37.457Z",
-  "tcgcsvLastUpdated": "2026-12-03T20:06:15+0000",
+  "generatedAt": "2026-12-04T21:32:01.530Z",
+  "tcgcsvLastUpdated": "2026-12-04T20:04:43+0000",
   "status": "ok",
   "summary": {
     "setsProcessed": 42,
@@ -13,12 +13,12 @@
     "cardsUsingPriceFallback": 0,
     "excludedNonPackCards": 1,
     "fx": {
-      "usdCad": 1.4266,
-      "date": "2026-12-03",
+      "usdCad": 1.4213,
+      "date": "2026-12-04",
       "source": "Bank of Canada Valet FXUSDCAD"
     },
     "requests": 102,
-    "durationMs": 16704
+    "durationMs": 18535
   },
   "setsMissingPullData": [
     {
@@ -268,11 +268,6 @@
       "reason": "deny list"
     },
     {
-      "groupId": 1423,
-      "name": "Nintendo Promos",
-      "reason": "deny list"
-    },
-    {
       "groupId": 1422,
       "name": "POP Series 1",
       "reason": "deny list"
@@ -318,18 +313,8 @@
       "reason": "deny list"
     },
     {
-      "groupId": 1938,
-      "name": "Alternate Art Promos",
-      "reason": "deny list"
-    },
-    {
       "groupId": 2289,
       "name": "Blister Exclusives",
-      "reason": "deny list"
-    },
-    {
-      "groupId": 2175,
-      "name": "Burger King Promos",
       "reason": "deny list"
     },
     {
@@ -340,16 +325,6 @@
     {
       "groupId": 2374,
       "name": "Miscellaneous Cards & Products",
-      "reason": "deny list"
-    },
-    {
-      "groupId": 2205,
-      "name": "Pikachu World Collection Promos",
-      "reason": "deny list"
-    },
-    {
-      "groupId": 2332,
-      "name": "Professor Program Promos",
       "reason": "deny list"
     }
   ],
