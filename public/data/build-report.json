@@ -1,7 +1,7 @@
 {
   "contractVersion": 1,
-  "generatedAt": "2026-12-12T21:32:34.728Z",
-  "tcgcsvLastUpdated": "2026-12-12T20:06:23+0000",
+  "generatedAt": "2026-12-13T21:32:10.133Z",
+  "tcgcsvLastUpdated": "2026-12-13T20:06:24+0000",
   "status": "ok",
   "summary": {
     "setsProcessed": 42,
@@ -18,7 +18,7 @@
       "source": "Bank of Canada Valet FXUSDCAD"
     },
     "requests": 102,
-    "durationMs": 17661
+    "durationMs": 17852
   },
   "setsMissingPullData": [
     {
